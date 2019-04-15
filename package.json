@@ -33,7 +33,7 @@
   "dependencies": {
     "areq": "^0.2.0",
     "busyman": "^0.3.0",
-    "cc-znp": "git+https://github.com/Koenkk/cc-znp.git#15273faaaa91eecb914faf2497ded85f8a7c2bba",
+    "cc-znp": "git+https://github.com/Koenkk/cc-znp.git#099b16a894cdc22184d44d3c9c9e74bc6c0e966e",
     "debug": "^3.2.6",
     "objectbox": "^0.3.0",
     "proving": "^0.1.0",
@@ -41,7 +41,7 @@
     "zcl-id": "git+https://github.com/Koenkk/zcl-id.git#4fa75c92424cd070a3bf6e1f4640b1e3ad8f802d",
     "zcl-packet": "git+https://github.com/Koenkk/zcl-packet.git#31b023453793dda9536a1dd874bf65d2b1b3fc7f",
     "ziee": "^0.3.0",
-    "zstack-constants": "^0.2.0"
+    "zstack-constants": "git+https://github.com/Koenkk/zstack-constants#a6a57116a42ab38cd87d33e4737502c28c46d1b3"
   },
   "devDependencies": {
     "chai": "^3.5.0",
